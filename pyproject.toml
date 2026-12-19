@@ -1,0 +1,5 @@
+[tool.pytest.ini_options]
+markers = [
+    "unit: Unit tests for CCSDS FEC, randomizer, and framing",
+    "integration: End-to-end baseband receiver tests",
+]

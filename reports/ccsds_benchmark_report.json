@@ -1,0 +1,78 @@
+{
+  "capture_file": "data/ccsds_multiframe_ebn0_5p5db.cf32",
+  "capture_sha256": "b0e4e422cc0870cd8f6ea7454a4f487dd79d37059e1a21ce1af4659868835334",
+  "sample_rate_hz": 1000000.0,
+  "sps": 4,
+  "eb_n0_sweep_db": [
+    1.5,
+    2.5,
+    3.5,
+    4.5,
+    5.5,
+    6.5
+  ],
+  "raw_channel_ber": [
+    0.341323,
+    0.205417,
+    0.071668,
+    0.052253,
+    0.034036,
+    0.019175
+  ],
+  "hard_fec_ber": [
+    0.503737,
+    0.503363,
+    0.024477,
+    1e-05,
+    1e-05,
+    1e-05
+  ],
+  "soft_fec_ber": [
+    0.498505,
+    0.501868,
+    1e-05,
+    1e-05,
+    1e-05,
+    1e-05
+  ],
+  "reference_run_5p5db": {
+    "cfo_est_hz": 1351.36,
+    "doppler_rate_est_hz_s": 150.23,
+    "detected_sym_offset": 42,
+    "all_frames_valid": true,
+    "evm_rms_pct": 46.42,
+    "decoded_frames_meta": [
+      {
+        "frame_index": 0,
+        "asm_bit_errors": 0,
+        "rs_bytes_corrected": 0,
+        "rs_valid": true,
+        "tm_crc16_valid": true,
+        "scid": 500,
+        "vcid": 2,
+        "mc_frame_count": 0
+      },
+      {
+        "frame_index": 1,
+        "asm_bit_errors": 0,
+        "rs_bytes_corrected": 0,
+        "rs_valid": true,
+        "tm_crc16_valid": true,
+        "scid": 500,
+        "vcid": 2,
+        "mc_frame_count": 1
+      },
+      {
+        "frame_index": 2,
+        "asm_bit_errors": 0,
+        "rs_bytes_corrected": 0,
+        "rs_valid": true,
+        "tm_crc16_valid": true,
+        "scid": 500,
+        "vcid": 2,
+        "mc_frame_count": 2
+      }
+    ]
+  },
+  "hardware_status": "NOT_EXECUTED (synthetic complex64 multi-frame telemetry benchmark)"
+}
