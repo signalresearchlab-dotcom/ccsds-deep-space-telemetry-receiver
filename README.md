@@ -26,4 +26,8 @@ python3 generate_artifacts.py
 ## Sample Capture & Provenance
 - **IQ File:** `data/ccsds_multiframe_ebn0_5p5db.cf32` (`complex64`, `1 MSPS`, `4 sps`, 3 back-to-back CCSDS transfer frames with `CFO = +1350 Hz` and `Doppler drift = +240 Hz/s`)
 - **Audit Report & SHA-256:** `reports/ccsds_benchmark_report.json`
-- **Verification Status:** `3/3 pytest` passing on synthetic `complex64` streams (`hardware_status: NOT_EXECUTED`).
+- **Verification Status:** `5/5 pytest` passing on synthetic `complex64` streams (`hardware_status: NOT_EXECUTED`).
+
+## CLI & CI
+- CLI: `python3 -m ccsds_rx --input data/ccsds_multiframe_ebn0_5p5db.cf32 --num-frames 3`
+- Architecture: `docs/architecture.md` | CI: `.github/workflows/ci.yml`

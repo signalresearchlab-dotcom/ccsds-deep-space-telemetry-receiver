@@ -1,0 +1,14 @@
+name: CCSDS Receiver CI
+on: [push, pull_request]
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install numpy matplotlib pytest
+      - run: PYTHONPATH=. pytest -v
+      - run: PYTHONPATH=. python3 -m ccsds_rx --self-test
+      - run: PYTHONPATH=. python3 -m ccsds_rx --input data/ccsds_multiframe_ebn0_5p5db.cf32 --num-frames 3
