@@ -31,3 +31,11 @@ python3 generate_artifacts.py
 ## CLI & CI
 - CLI: `python3 -m ccsds_rx --input data/ccsds_multiframe_ebn0_5p5db.cf32 --num-frames 3`
 - Architecture: `docs/architecture.md` | CI: `.github/workflows/ci.yml`
+
+---
+
+## Author & License
+
+- **Author:** Shahnawaz Khurram — Principal RF & DSP Engineer
+- **Organization:** [Signal Research Lab](https://github.io)
+- **License:** MIT License (`Copyright (c) 2026 Shahnawaz Khurram — Signal Research Lab`)

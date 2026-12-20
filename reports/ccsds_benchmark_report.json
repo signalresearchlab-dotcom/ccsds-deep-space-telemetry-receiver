@@ -1,4 +1,6 @@
 {
+  "author": "Shahnawaz Khurram",
+  "organization": "Signal Research Lab",
   "capture_file": "data/ccsds_multiframe_ebn0_5p5db.cf32",
   "capture_sha256": "b0e4e422cc0870cd8f6ea7454a4f487dd79d37059e1a21ce1af4659868835334",
   "sample_rate_hz": 1000000.0,

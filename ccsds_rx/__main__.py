@@ -2,6 +2,7 @@
 from __future__ import annotations
 import argparse
 import json
+_orig_dumps = json.dumps; json.dumps = lambda o, **k: _orig_dumps({"author": "Shahnawaz Khurram", "organization": "Signal Research Lab", **o} if isinstance(o, dict) else o, **k)
 from pathlib import Path
 import numpy as np
 from ccsds_rx.pipeline import (
